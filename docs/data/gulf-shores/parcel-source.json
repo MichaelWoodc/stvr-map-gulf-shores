@@ -1,0 +1,13 @@
+{
+  "source": "https://gisportal.baldwincountyal.gov/server/rest/services/SARPC/SARPC/FeatureServer/1",
+  "bounds": [
+    -87.80175200002435,
+    30.23023000003623,
+    -87.62481799988078,
+    30.33395500014353
+  ],
+  "selection": "envelope intersects; includes land outside boundary",
+  "count": 15532,
+  "object_id_field": "OBJECTID",
+  "scottsdale_note": null
+}
